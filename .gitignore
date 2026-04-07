@@ -1,0 +1,5 @@
+# Ignore MacOS files
+.DS_Store
+
+# Ignore MATLAB autosave files
+*.asv
