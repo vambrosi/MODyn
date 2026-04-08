@@ -16,7 +16,7 @@ conn = db.connect(experimentFolder);
 repo = gitrepo;
 
 fTable = table;
-fTable.name = string(functions(fHandle).function);
+fTable.name = string(func2str(fHandle));
 fTable.date = string(datetime("now"), 'yyyy-MM-dd HH:mm:ss'); 
 fTable.git_commit = repo.LastCommit.ID;
 
